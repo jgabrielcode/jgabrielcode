@@ -1,20 +1,24 @@
 # 👋 Olá, eu sou o João Gabriel
 
-**Desenvolvedor Full Stack em formação, com foco em back-end.**
-Trabalho com logística e crio ferramentas que resolvem problemas reais da operação.
+**Desenvolvedor em formação, com interesse em back-end e full stack.**
+Trabalho com logística e gosto de criar ferramentas que resolvem problemas reais do dia a dia.
 
 🎓 Cursando Ciência da Computação (2/8)
-🔭 Construindo uma API REST com banco de dados para o [Logi Box](https://github.com/jgabrielcode/logi-box)
-🌱 Estudando back-end com Node.js e SQL
+🔨 Aplicando o que aprendo na faculdade em projetos próprios
+🌱 Praticando consumo de APIs com JavaScript
 📫 Vamos conversar? Os links estão logo abaixo.
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos
 
 ### 📦 [Logi Box](https://github.com/jgabrielcode/logi-box)
-Ferramenta digital para profissionais de logística, com conversões do dia a dia (milheiro → unidades e unidades → caixas). Nasceu de uma necessidade real do meu trabalho e foi apresentada aos gestores da empresa, com feedback positivo.
-**Próximos passos:** API REST, banco de dados, autenticação e deploy.
+Ferramenta para profissionais de logística, com conversões do dia a dia (milheiro → unidades e unidades → caixas). Nasceu de uma necessidade real do meu trabalho e foi apresentada aos gestores da empresa, com feedback positivo.
+**Status:** em desenvolvimento.
+
+### 🎓 Edura
+Plataforma de estudos com sistema de cadastros, em desenvolvimento como projeto de prática da faculdade.
+**Status:** em desenvolvimento.
 
 ### 🌐 [Portfólio](https://github.com/jgabrielcode/joao-gabriel-dev-portifolio)
 Site pessoal com meus projetos, habilidades e experiência em desenvolvimento web.
@@ -31,10 +35,11 @@ Site pessoal com meus projetos, habilidades e experiência em desenvolvimento we
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**Estudando agora**
+**Estudando na faculdade**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 ---
 
